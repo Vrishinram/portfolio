@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:312E81,100:38BDF8&height=210&section=header&text=Vrishin%20Ram%20K&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%26%20AI%20Security%20Developer%20Portfolio%20(Next.js%2016)&descAlignY=58&descSize=16" width="100%" alt="Portfolio Banner"/>
+<img src="docs/banner.svg" width="100%" alt="Portfolio Banner"/>
 
 <p>
   <strong>A modern, smooth-scrolling developer portfolio for Vrishin Ram K — Cybersecurity Analyst, Blue Teaming Specialist &amp; Full-Stack Engineer — built with Next.js 16, React 19, Framer Motion, and Lenis.</strong>
@@ -118,6 +118,6 @@ portfolio/
   <a href="https://portfolio-vrishinrams-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:312E81,100:38BDF8&height=90&section=footer" width="100%" alt="Footer Wave"/>
+<img src="docs/footer.svg" width="100%" alt="Footer Wave"/>
 
 </div>
